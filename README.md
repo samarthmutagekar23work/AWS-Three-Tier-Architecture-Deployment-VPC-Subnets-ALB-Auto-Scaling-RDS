@@ -6,7 +6,7 @@ alt text
 
 The application follows the classic three-tier architecture:
 
-Frontend Tier (Presentation Layer)
+Frontend Tier (Presentation Layer)..
 
 HTML/CSS/JavaScript
 Served by NGINX web servers
@@ -36,6 +36,7 @@ PHP Servers: EC2 instances in an auto-scaling group
 RDS MySQL: Managed relational database service
 Directory Structure
 three-tier-architecture-aws/
+
 ├── frontend/
 │   ├── index.html            # Main HTML file
 │   ├── styles.css            # CSS styles
@@ -53,6 +54,8 @@ three-tier-architecture-aws/
     ├── frontend_server.md     # Frontend server configurations
     ├── backend_server.md     # Backend server configurations
     ├── nginx_config     # Nginx server configurations
+
+    
 Local Setup
 Prerequisites
 Web server with PHP support (XAMPP, WAMP, MAMP, etc.)
